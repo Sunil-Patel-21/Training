@@ -1,0 +1,23 @@
+			Git and GitHub
+
+1) git init => Initializing git repo
+
+2) git add. => Stage all files
+
+3) git commit -m "message" => Commit stage files with message
+
+4) git branch => List all branches
+
+5) git branch <branch name> => Create a new branch
+
+6) git checkout <branch name> => Switch to another branch
+
+7) git checkout -b <branch name> => create and switch to new branch
+
+8) git merge <branch name> => merge a branch into current branch
+
+9) git branch -d <branch name> => to delete a specific branch
+
+10) git log => To show all commit history
+
+11) git status => Show modified , staged and untracked files
