@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      h1 {
+        background-color: #333;
+        text-align: center;
+        padding: 20px;
+        color: white;
+      }
+      .card-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        background-color: blue;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+        height: 100%;
+      }
+      .card {
+        background-color: azure;
+        height: 100px;
+        display: grid;
+        place-items: center;
+      }
+      .move {
+        background-color: lightgreen;
+        grid-row: 3;
+        grid-column: 3;
+      }
+      .big {
+        width: 100%;
+        height: 100%;
+        grid-row: span 2;
+        grid-column: span 2;
+        background-color: aqua;
+      }
+      @media (min-width: 600px) {
+        .card-container {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+      @media (min-width: 900px) {
+        .card-container {
+          display: grid;
+          grid-template-columns: repeat(5, 1fr);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h1>CSS3 Grid</h1>
+    <div class="card-container">
+      <div class="card move">Card 1</div>
+      <div class="card big">Card 2</div>
+      <div class="card">Card 3</div>
+      <div class="card">Card 4</div>
+      <div class="card">Card 5</div>
+      <div class="card">Card 6</div>
+      <div class="card">Card 7</div>
+      <div class="card">Card 8</div>
+      <div class="card">Card 9</div>
+      <div class="card">Card 10</div>
+      <div class="card">Card 11</div>
+      <div class="card">Card 12</div>
+      <div class="card">Card 13</div>
+      <div class="card">Card 14</div>
+      <div class="card">Card 15</div>
+      <div class="card">Card 16</div>
+    </div>
+  </body>
+</html>
