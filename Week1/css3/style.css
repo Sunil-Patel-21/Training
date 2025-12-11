@@ -3,3 +3,22 @@
   padding: 0;
   box-sizing: border-box;
 }
+.container {
+  background-color: red;
+  height: 200px;
+  width: 200px;
+  animation: myAnimation 4s linear;
+  position: relative;
+}
+
+@keyframes myAnimation {
+  0% {
+    left: 0;
+  }
+  50% {
+    left: 50%;
+  }
+  100% {
+    left: 0;
+  }
+}
